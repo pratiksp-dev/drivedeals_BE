@@ -6,8 +6,6 @@ services:
     plan: free
     healthCheckPath: /api/v1/actuator/health
     envVars:
-      - key: SPRING_PROFILES_ACTIVE
-        value: prod
       - key: JWT_SECRET
         generateValue: true
       - key: DB_URL
